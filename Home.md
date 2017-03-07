@@ -4,4 +4,4 @@ Welcome to the OffAndPacing wiki!
 
 ## Resources
 
-* [My Horses]()
+* [My Horses](My-Horses)
